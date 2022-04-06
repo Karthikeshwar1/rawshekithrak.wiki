@@ -12,7 +12,7 @@ There lies a master key in a repository named after all the keys you found so fa
 ```
 Clue:
 
-To find the second master key, go back to where you came from,
+To find the second master key, go back to where you started this journey from,
 and think about what the non-Chinese eat the noodles with
 
 ```
