@@ -1,5 +1,4 @@
 Wow! You made it so far!
-Whatever keys you'll find from here, are gonna be master keys!
 
 ```
 Clue:
