@@ -10,6 +10,8 @@ There lies a master key in a repository named after all the keys you found so fa
 <br>
 
 ```
+Clue:
+
 To find the second master key, go back to where you came from,
 and think about what the non-Chinese eat the noodles with
 
